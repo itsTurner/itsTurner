@@ -1,11 +1,12 @@
 # Hey, itsMe – Tavin!
 
-I'm a technologist (& free time pull requester) from now-sunny CO ⛰️
+I'm a technologist (& free time pull requester) from now-snowy CO 🏔️
 
 ### Right now I'm...
- 🌺 Enabling at **Ibotta**  
+ 🌺 Enabling at **[Ibotta](https://github.com/Ibotta)**  
  💫 Researching quantum systems @ **QUASAR**  
- 👀 Building super-secret **new stuff** (stick around)  
+ 🪨 Making software for good @ **[80310](https://80310.co)**   
+ 🏃 Running, biking, swimming, + engineering @ **[Mechanics in Motion](https://github.com/Mechanics-in-Motion)**   
  📻 Skyrocketing my [playlist count](https://open.spotify.com/user/camelinatardis)
 
 ### Recently I was...
@@ -14,12 +15,14 @@ I'm a technologist (& free time pull requester) from now-sunny CO ⛰️
 
 ### Talk to me about...
  ⚛️ Quantum  
+ 🗺️ Visualization
+ 🏗️ AI architecture
  🍵 Your favorite tea  
  🤝 Computing for good  
  🗣️ Computational linguistics  
  🎓 Computer science education  
  🌐 Tuesday night's Wikipedia rabbithole  
- 🔬 Your research, projects, company, or opportunities (I'm looking!)  
+ 🔬 Your research, projects, company, or opportunities
  💡 Or whatever else you're working on
  
 #### HMU via anything on my profile sidebar, or put your OSINT to work (respectfully)

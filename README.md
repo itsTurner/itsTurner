@@ -15,14 +15,14 @@ I'm a technologist (& free time pull requester) from now-snowy CO 🏔️
 
 ### Talk to me about...
  ⚛️ Quantum  
- 🗺️ Visualization
- 🏗️ AI architecture
+ 🗺️ Visualization    
+ 🏗️ AI architecture    
  🍵 Your favorite tea  
  🤝 Computing for good  
  🗣️ Computational linguistics  
  🎓 Computer science education  
  🌐 Tuesday night's Wikipedia rabbithole  
- 🔬 Your research, projects, company, or opportunities
+ 🔬 Your research, projects, company, or opportunities    
  💡 Or whatever else you're working on
  
 #### HMU via anything on my profile sidebar, or put your OSINT to work (respectfully)
